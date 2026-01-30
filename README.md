@@ -1,4 +1,12 @@
-## Hi there 👋
+## Get to know me from my projects (To be completed)
+
+### Embedded
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white)
+![STM32](https://img.shields.io/badge/stm32-%23035a91.svg?style=flat-square&logo=stmicroelectronics&logoColor=white)
+
+### Data Science & AI 
+![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 
 <!--
 **rafjj/rafjj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
