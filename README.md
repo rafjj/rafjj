@@ -14,7 +14,7 @@ kernels that try to get every FLOP out of the silicon.
  
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**FP4 GEMM on Blackwell**]() | Benchmarking harness and evaluation pipeline for block-scaled MXFP4/NVFP4 GEMM and quantization kernels on consumer Blackwell (sm_120), with wave-aware cost models for picking kernel configurations | CUDA, C++, Python |
+| [**FP4 GEMM on Blackwell**](https://github.com/rafjj/fp4-cost-model) | Benchmarking harness and evaluation pipeline for block-scaled MXFP4/NVFP4 GEMM and quantization kernels on consumer Blackwell (sm_120), with wave-aware cost models for picking kernel configurations | CUDA, C++, Python |
 | **TinyML on STM32** *(coming soon)* | Motion classification and sensor anomaly detection on a Cortex-M4 with 64 KB of RAM: 50 Hz IMU logger with a CRC-checked UART protocol, training pipeline and int8 quantization | C, STM32 HAL, TensorFlow Lite |
 | **ADCS on STM32** | Attitude determination and control in pure C on an ARM Cortex-M: Kalman filter for real-time attitude estimation, bare-metal I2C sensor drivers, MISRA C:2012/2023 | C, STM32, FreeRTOS |
  
