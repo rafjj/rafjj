@@ -1,4 +1,4 @@
-# Hi, I'm Rafael 👋
+# Hi, I'm Rafael!
  
 **Embedded software engineer in Turin, working from microcontrollers up to GPUs.**
  
